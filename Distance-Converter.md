@@ -70,12 +70,18 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |10560  |OK |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |2.0  |OK |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |3218.68  |OK|
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 |OK |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |6.56168  |OK |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |2.0  |OK |
+| 01 | Miles to Feet | miles = 1.0 | 5280 |5280  |OK |
+| 02 | Miles to Feet | miles = 2.0 | 10560 |10560  |OK |
+| 03 | Feet to Miles | feet = 5280 | 1.0 |1.0  |OK |
+| 04 | Feet to Miles | feet = 10560 | 2.0 |2.0  |OK |
+| 05 | Miles to Metres | metres = 1.0 | 1609.34 |1609.34  |OK|
+| 06 | Miles to Metres | metres = 2.0 | 3218.68 |3218.68  |OK|
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 |OK |
+| 08 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 |OK |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 |3.28084  |OK |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 |6.56168  |OK |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 |1.0  |OK |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 |2.0  |OK |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
