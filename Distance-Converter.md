@@ -46,11 +46,10 @@ Only one of the the following features is required to achieve an outstanding app
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
 
 ![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Miles%20to%20feet.png)
 ### Screen Shot 2 
-Entering an invalid distance. 
+![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/invalid%20distance.png)
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
 ### Screen Shot 3
