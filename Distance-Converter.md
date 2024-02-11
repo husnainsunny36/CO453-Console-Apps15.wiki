@@ -46,15 +46,16 @@ Only one of the the following features is required to achieve an outstanding app
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
-
 ![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Miles%20to%20feet.png)
+
 ### Screen Shot 2 
 Invalid Distance
 ![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/invalid%20distance.png)
 
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
-If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Invalid%20Choice.png)
+
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
