@@ -110,7 +110,7 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Invalid distance | miles = 1.0m | Error Message & repeat |error: please enter valid number  |OK|
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |error: please enter valid number  | |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat |error: please enter valid number  |Ok |
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | error, Invalid Input |Ok |
 
 ## Evaluation
