@@ -48,7 +48,7 @@ Only one of the the following features is required to achieve an outstanding app
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
 
-![Screen Shot](file:///C:/Users/husna/OneDrive%20-%20Burnley%20College/Documents/CO453/CO453-Console-Apps15/Images/Miles%20to%20feet.png)
+![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Miles%20to%20feet.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
