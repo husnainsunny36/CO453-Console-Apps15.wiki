@@ -113,9 +113,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | error, Invalid Input |Ok |
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. No option to go back and changer the input once is entered.
+2. Need user interface improvement for the distance convertor.
+3. Converter have only three units to convert. 
+4. User should have more conversion option.
+5. System only do one conversation at the time.
