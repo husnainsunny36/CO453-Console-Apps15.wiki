@@ -50,6 +50,7 @@ One Sample Conversion with valid data
 
 ### Screen Shot 2 
 Invalid Distance
+
 ![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/invalid%20distance.png)
 
 ### Screen Shot 3
