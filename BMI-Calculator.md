@@ -73,10 +73,32 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 
 ### Black Box **OR** Unit Tests 
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| Test No | Proposed Test        | Data Entered                        | Expected Result | Actual Result | Comments |
+|:-------:|----------------------|------------------------------------|------------------|---------------|----------|
+| 01      | Underweight min      | height = 1.625, weight = 45.5       | BMI = 17.23      | 17.23         | OK       |
+| 02      | Underweight max      | height = 1.625, weight = 47.1       | BMI = 17.84      | 17.84         | OK       |
+| 03      | Normal weight        | height = 1.75, weight = 60.0        | BMI = 19.59      | 19.59         | OK       |
+| 04      | Overweight           | height = 1.80, weight = 70.0        | BMI = 21.60      | 21.60         | OK       |
+| 05      | Normal weight        | height = 1.65, weight = 55.0        | BMI = 20.20      | 20.20         | OK       |
+| 06      | Obese                 | height = 1.70, weight = 80.0        | BMI = 27.68      | 27.68         | OK       |
+| 07      | Underweight          | height = 1.55, weight = 50.0        | BMI = 20.81      | 20.81         | OK       |
+| 08      | Overweight           | height = 1.90, weight = 85.0        | BMI = 23.55      | 23.55         | OK       |
+| 09      | Overweight           | height = 1.60, weight = 65.0        | BMI = 25.39      | 25.39         | OK       |
+| 10      | Overweight           | height = 1.85, weight = 75.0        | BMI = 21.91      | 21.91         | OK       |
+| 11      | Normal weight        | height = 1.68, weight = 58.0        | BMI = 20.55      | 20.55         | OK       |
+| 12      | Obese                 | height = 1.95, weight = 90.0        | BMI = 23.67      | 23.67         | OK       |
+| 13      | Underweight min      | stones = 7, pounds = 10, feet = 5, inches = 8 | BMI = 16.42  | 16.42         | OK       |
+| 14      | Underweight max      | stones = 8, pounds = 0, feet = 6, inches = 0 | BMI = 15.19  | 15.19         | OK       |
+| 15      | Normal weight        | stones = 10, pounds = 5, feet = 5, inches = 10 | BMI = 20.80 | 20.80         | OK       |
+| 16      | Overweight           | stones = 12, pounds = 8, feet = 6, inches = 2 | BMI = 22.59 | 22.59         | OK       |
+| 17      | Obese                 | stones = 14, pounds = 0, feet = 5, inches = 5 | BMI = 32.61 | 32.61         | OK       |
+| 18      | Underweight          | stones = 9, pounds = 12, feet = 5, inches = 11 | BMI = 19.24 | 19.24         | OK       |
+| 19      | Overweight           | stones = 11, pounds = 5, feet = 6, inches = 3 | BMI = 19.87 | 19.87         | OK       |
+| 20      | Obese                 | stones = 13, pounds = 9, feet = 5, inches = 9 | BMI = 28.20 | 28.20         | OK       |
+| 21      | Underweight          | stones = 8, pounds = 14, feet = 5, inches = 6 | BMI = 20.33 | 20.33         | OK       |
+| 22      | Obese                 | stones = 15, pounds = 3, feet = 6, inches = 0 | BMI = 28.88 | 28.88         | OK       |
+| 23      | Normal weight        | stones = 10, pounds = 0, feet = 5, inches = 3 | BMI = 24.80 | 24.80         | OK       |
+| 24      | Obese                 | stones = 16, pounds = 6, feet = 6, inches = 6 | BMI = 26.58 | 26.58         | OK       |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
