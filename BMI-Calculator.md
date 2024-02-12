@@ -43,10 +43,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 12. Adding adjustments for BAME, and Children
 
 ## Design
-### UML Activity Diagram
-*The student should add an activity diagram here summarising the program activities*
+### Activity Diagram
+![Activity Diagram](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/ConsoleAppProject/App02/Activity_Diagram.png)
 ### UML Class Diagram
-*The student should add a full class diagram here*
+![Activity Diagram](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/ConsoleAppProject/App02/App02_classes_Diagrams.png)
 ## Testing
 ### Console Screen Shots
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
