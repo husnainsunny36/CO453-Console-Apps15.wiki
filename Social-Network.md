@@ -60,7 +60,6 @@ The user can:-
 *NONE*
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
 1. The System only allowed one message and photo post at the time.
 2. The System only able to see image name not actual picture.
 3. No graphical user interface.
