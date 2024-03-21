@@ -32,9 +32,8 @@ The user can:-
 9. Web Version or Web Front End
 10. Save posts in a database
 ## Design
-### UML: Use Case Diagram 
-*to be replaced by the student*      
-[Example Use Case Diagram](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/ConsoleAppProject/App04/UserCase%20Diagram.png)
+### UML: Use Case Diagram      
+![Use Case Diagram](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/ConsoleAppProject/App04/UserCase%20Diagram.png)
 
 ### UML: Class Diagram
 *to be replaced by the student*      
