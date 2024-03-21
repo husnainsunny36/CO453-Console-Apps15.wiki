@@ -35,9 +35,8 @@ The user can:-
 ### UML: Use Case Diagram      
 ![Use Case Diagram](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/ConsoleAppProject/App04/UserCase%20Diagram.png)
 
-### UML: Class Diagram
-*to be replaced by the student*      
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+### UML: Class Diagram      
+![Class Diagram](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/ConsoleAppProject/App04/Class%20Diagram.png)
 
 ## Testing
 *Just add a screen shot of the 9 features listed*
