@@ -46,8 +46,8 @@ The game must be based on an Object-Oriented approach using at least three class
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 
 ## Game Class Diagram 
-*Game Class and Controllers: This must be reverse engineered after coding is completed*
-
+[*Game Class and Controllers: This must be reverse engineered after coding is completed*
+![Class diagram](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Class%20diagramG.png)
 ## Game Class Diagram 
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
 
