@@ -55,9 +55,14 @@ The game must be based on an Object-Oriented approach using at least three class
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 
 ## Screen Shots
-*At least 4 screen shots Game start, middle and end
-*A live demonstration or video of winning the game*
-*A live demonstration or video example of loosing the game*
+![Start Game](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Screenshot%202024-05-01%20155203.png)
+![Start Game](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Screenshot%202024-05-01%20154933.png)
+![Start Game](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Screenshot%202024-05-01%20155052.png)
+![Start Game](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Screenshot%202024-05-01%20155149.png)
+
+
+
+
 
 # Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
