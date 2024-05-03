@@ -29,7 +29,17 @@ The game must be based on an Object-Oriented approach using at least three class
 ## Game Use Case Diagram 
 ![Use Case Diagram](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Use%20case%20game.drawio.png)
 ## Use Case Descriptions 
-*This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+| Use Case         | Description                                                                                                                                                                |
+|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Start Game       | This is the initial action where the player begins playing the game. This could involve loading the game environment.                                                       |
+| Play Level       | Once the game starts, the player enters a specific level or stage. This is where the core gameplay happens. The use case involves navigating the game environment, interacting with game elements, and progressing towards the level's objectives. |
+| Collect Points   | This is a sub-use case of "Play Level" where the player collects coins during the gameplay. Collecting coins might contribute to the player's score.                         |
+| Shoot Projectiles| Another sub-use case of "Play Level", this involves the player shooting projectiles at enemies.                                                                             |
+| Kill Enemies     | Extending from "Play Level", this use case involves the player actively engaging and defeating them. This could impact the player’s survival and progress in the game.      |
+| Avoid Enemies    | Extending from "Play Level", this use case involves the player avoiding contact with enemies. This could impact the player’s survival and progress in the game.             |
+| Lose/Win         | This use case denotes the conclusion of a game level or session where the player either wins (by meeting the objectives) or loses (by failing to meet objectives or losing all lives/health). |
+| Restart Game     | If the player loses or chooses to start over, this use case allows them to restart the game. This will reset the game state to the beginning of the level.                  |
+| Exit             | This is the action of quitting the game. It involves closing the game application and terminating all game-related processes.                                                 |
 
 ## Game Class Diagram 
 ![Class diagram](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Class%20Diagram%20new.drawio.png)
