@@ -50,8 +50,6 @@ The game must be based on an Object-Oriented approach using at least three class
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
 
 # Game Testing
-## Example Finished Game
-![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 
 ## Screen Shots
 ![Start Game](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Screenshot%202024-05-01%20155203.png)
