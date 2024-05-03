@@ -40,6 +40,9 @@ The game must be based on an Object-Oriented approach using at least three class
 | Lose/Win         | This use case denotes the conclusion of a game level or session where the player either wins (by meeting the objectives) or loses (by failing to meet objectives or losing all lives/health). |
 | Restart Game     | If the player loses or chooses to start over, this use case allows them to restart the game. This will reset the game state to the beginning of the level.                  |
 | Exit             | This is the action of quitting the game. It involves closing the game application and terminating all game-related processes.                                                 |
+| Player           | The primary user of the system, directly interacting with the game and performing all the use cases described.                                                 |
+| Enemy            | Likely a system-controlled actor, which engages with the player in the context of avoiding/killing enemies.                                                 |
+
 
 ## Game Class Diagram 
 ![Class diagram](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Class%20Diagram%20new.drawio.png)
