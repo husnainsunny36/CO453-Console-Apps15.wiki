@@ -103,9 +103,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Need to have a more user details (Name, age, gender).
+2. The system provides the user to have many options to calculate the BMI.
+3. Allow the users to define custom BMI categories to help meet their specific health guidelines.
+4. Introduce graphs or visual aids that display the user’s BMI in relation to the BMI categories.
+5. Provide more detailed information on health risks associated with different BMI ranges. This could include not just BAME groups but other demographics like age and sex.
