@@ -61,8 +61,8 @@ The game must be based on an Object-Oriented approach using at least three class
 
 # Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Introduce more varied environments with unique themes, obstacles, and aesthetics to maintain player interest over longer play sessions.
+2. Add more interactive elements such as platforms that move or change in response to player actions, which can introduce new strategies and challenges.
+3. Allow players to customize their character's appearance, which could add a personal touch and increase engagement.
+4. Implement a skill or level-up system where players can improve their character’s abilities or unlock new skills as they progress. This can add depth and a sense of achievement.
+5. Adding a settings option in the main menu of the game to manage audio preferences, such as turning off music or sound effects, would be an excellent enhancement.
