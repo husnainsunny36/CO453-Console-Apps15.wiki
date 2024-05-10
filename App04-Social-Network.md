@@ -51,10 +51,12 @@ Add Photo Post
 
 ![2](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App04%20test/Screenshot%202024-03-21%20153546.png)
 
-Remove Post
+Remove Post (Message and Image)
+
 
 ![3](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App04%20test/Screenshot%202024-03-21%20153647.png)
 
+![3](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/r%20post.png)
 
 
 ![6](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App04%20test/Screenshot%202024-03-21%20153935.png)
