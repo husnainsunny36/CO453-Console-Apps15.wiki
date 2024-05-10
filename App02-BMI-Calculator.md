@@ -62,9 +62,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 
 ### Web Screen Shots 
-*Please replace or remove these web example screen shots*    
-
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
+   
  
     
 ### BMI Chart Used
