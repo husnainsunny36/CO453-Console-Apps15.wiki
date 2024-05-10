@@ -76,7 +76,14 @@ Add Comments to post
 ![7](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/comment.png)
 
 
+Like or Unlike Post
+
+
+
 ![8](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App04%20test/Screenshot%202024-03-21%20154217.png)
+
+![8](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/like.png)
+
 
 
 
