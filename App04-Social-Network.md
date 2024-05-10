@@ -41,6 +41,8 @@ The user can:-
 ## Testing
 ![1](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App04%20test/Screenshot%202024-03-21%20152604.png)
 
+![1](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/10%20posts.png)
+
 ![2](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App04%20test/Screenshot%202024-03-21%20153546.png)
 
 ![3](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App04%20test/Screenshot%202024-03-21%20153647.png)
