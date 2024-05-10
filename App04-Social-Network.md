@@ -59,7 +59,13 @@ Remove Post (Message and Image)
 ![3](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/r%20post.png)
 
 
+Post by Users
+
+
 ![6](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App04%20test/Screenshot%202024-03-21%20153935.png)
+
+![6](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/user%20test.png)
+
 
 ![7](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App04%20test/Screenshot%202024-03-21%20154034.png)
 
