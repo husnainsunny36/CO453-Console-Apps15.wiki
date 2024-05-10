@@ -2,20 +2,18 @@
 
    
 ![PyGame](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Screenshot%202024-05-01%20155052.png)
-# General Game Requirements
-*The student must remove these general features and replace them with a specific game summary and list of proposed specific game features to gain the marks.  The deadline is Week 11*
+
 
 The game must be based on an Object-Oriented approach using at least three classes and containing the following basic general features.  You can use other languages such as Java or Python.
 
 ## Basic Features
 1. The player can move a character around the screen to accomplish some objective.
 2. Other moving objects/characters will try to stop the player accomplishing their objective.
-3. As the player proceeds their score can be increased by certain acts.
-4. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
-5. There should be graphical setting or background for the game.
+3. As the player proceeds their coin score increases.
+4. There is a graphical setting or background for the game.
 
 ## Advanced Features
-6. The game contains fixed objects such as walls, trees, rocks.
+6. The game contains fixed objects such as Grass, sun, clouds, rocks.
 7. The game should contain collision detection between the player object and other objects
 8. Some of the moving characters are animated.
 9. The game contains projectiles
