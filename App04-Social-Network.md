@@ -39,6 +39,7 @@ The user can:-
 ![Class Diagram](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/ConsoleAppProject/App04/Class%20Diagram.png)
 
 ## Testing
+
 ![1](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App04%20test/Screenshot%202024-03-21%20152604.png)
 
 Display all posts(10 Posts)
