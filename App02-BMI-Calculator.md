@@ -97,6 +97,35 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 23      | Normal weight        | stones = 10, pounds = 0, feet = 5, inches = 3 | BMI = 24.80 | 24.80         | OK       |
 | 24      | Obese                 | stones = 16, pounds = 6, feet = 6, inches = 6 | BMI = 26.58 | 26.58         | OK       |
 
+
+
+Test 1
+
+![Screenshot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App02%20new%20test/1B.png)   
+
+Test 2
+
+![Screenshot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App02%20new%20test/2b.png)   
+
+Test 3
+
+![Screenshot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App02%20new%20test/3b.png)   
+
+
+Test 4
+
+![Screenshot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App02%20new%20test/4b.png)   
+
+Test 5
+
+![Screenshot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App02%20new%20test/5b.png)   
+
+Test 6
+
+![Screenshot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App02%20new%20test/6b.png)   
+
+
+
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 
