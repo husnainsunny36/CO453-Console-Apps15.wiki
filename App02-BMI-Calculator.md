@@ -124,6 +124,31 @@ Test 6
 
 ![Screenshot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App02%20new%20test/6b.png)   
 
+Test 7
+
+![Screenshot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App02%20new%20test/7b.png)   
+
+Test 8
+
+![Screenshot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App02%20new%20test/8b.png)   
+
+Test 9
+
+![Screenshot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App02%20new%20test/9b.png)   
+
+Test 10
+
+![Screenshot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App02%20new%20test/10b.png)   
+
+Test 11
+
+![Screenshot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App02%20new%20test/11b.png)   
+
+Test 12
+
+![Screenshot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App02%20new%20test/12b.png)   
+
+
 
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
