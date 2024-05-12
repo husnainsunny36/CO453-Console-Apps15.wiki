@@ -43,19 +43,6 @@ Only one of the the following features is required to achieve an outstanding app
 ![Activity Diagram](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/ConsoleAppProject/App01/UML_Class%20Diagram%20(1).png)
 
 
-
-### Screen Shot 2 
-Invalid Distance
-
-![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/invalid%20distance.png)
-
-### Screen Shot 3
-Entering an invalid choice of distance unit.
-![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Invalid%20Choice.png)
-
-### Screen Shot 4
-Screen shots showing that the outstanding features are working
-
 ## Feature Testing
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
@@ -128,6 +115,20 @@ Miles To Metres
 ![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Miles%20to%20Metres.png)
 
 ![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App01%20new%20test/miles%20to%20metres%202.png)
+
+Invalid Distance 1
+
+![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App01%20new%20test/invalid%201.png)
+
+Invalid Distance 2
+
+![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App01%20new%20test/invalid%202.png)
+
+Invalid Unit Choice
+
+![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/App01%20new%20test/invalid%203.png)
+
+
 
 
 ## Evaluation
