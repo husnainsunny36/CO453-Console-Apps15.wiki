@@ -79,7 +79,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 05      | Over weight        | height = 1.65, weight = 68.0        | BMI = 24.97      | 24.97         | OK       |
 | 06      | Overweight                | height = 1.70, weight = 80.0        | BMI = 27.68      | 27.68         | OK       |
 | 07      | Obese Class I          | height = 1.57, weight = 75.0        | BMI = 30.42      | 30.42         | OK       |
-| 08      | Obese Class I           | height = 1.90, weight = 90.0        | BMI = 24.93      | 24.93         | OK       |
+| 08      | Obese Class I           | height = 1.77, weight = 95.0        | BMI = 30.32      | 30.32         | OK       |
 | 09      | Obese Class II           | height = 1.60, weight = 65.0        | BMI = 25.39      | 25.39         | OK       |
 | 10      | Obese Class II           | height = 1.85, weight = 86.0        | BMI = 25.12      | 25.12         | OK       |
 | 11      | Obese Class III        | height = 1.68, weight = 58.0        | BMI = 20.54      | 20.54         | OK       |
