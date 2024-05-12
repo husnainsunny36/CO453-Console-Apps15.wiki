@@ -78,7 +78,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 04      | Normal Weight           | height = 1.80, weight = 70.0        | BMI = 21.60      | 21.60         | OK       |
 | 05      | Normal weight        | height = 1.65, weight = 55.0        | BMI = 20.20      | 20.20         | OK       |
 | 06      | Overweight                | height = 1.70, weight = 80.0        | BMI = 27.68      | 27.68         | OK       |
-| 07      | Underweight          | height = 1.55, weight = 50.0        | BMI = 20.81      | 20.81         | OK       |
+| 07      | Underweight          | height = 1.57, weight = 45.5        | BMI = 18.45      | 18.45         | OK       |
 | 08      | Overweight           | height = 1.90, weight = 85.0        | BMI = 23.55      | 23.55         | OK       |
 | 09      | Overweight           | height = 1.60, weight = 65.0        | BMI = 25.39      | 25.39         | OK       |
 | 10      | Overweight           | height = 1.85, weight = 75.0        | BMI = 21.91      | 21.91         | OK       |
