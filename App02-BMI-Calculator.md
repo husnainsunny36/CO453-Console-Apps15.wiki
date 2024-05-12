@@ -83,7 +83,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 09      | Overweight           | height = 1.60, weight = 65.0        | BMI = 25.39      | 25.39         | OK       |
 | 10      | Overweight           | height = 1.85, weight = 86.0        | BMI = 25.12      | 25.12         | OK       |
 | 11      | Normal weight        | height = 1.68, weight = 58.0        | BMI = 20.54      | 20.54         | OK       |
-| 12      | Obese                 | height = 1.95, weight = 90.0        | BMI = 23.67      | 23.67         | OK       |
+| 12      | Obese                 | height = 1.80, weight = 97.0        | BMI = 29.93      | 29.93         | OK       |
 | 13      | Underweight min      | stones = 7, pounds = 10, feet = 5, inches = 8 | BMI = 16.42  | 16.42         | OK       |
 | 14      | Underweight max      | stones = 8, pounds = 0, feet = 6, inches = 0 | BMI = 15.19  | 15.19         | OK       |
 | 15      | Normal weight        | stones = 10, pounds = 5, feet = 5, inches = 10 | BMI = 20.80 | 20.80         | OK       |
