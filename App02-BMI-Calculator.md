@@ -83,7 +83,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 09      | Obese Class II           | height = 1.54, weight = 84.0        | BMI = 35.41      | 35.41         | OK       |
 | 10      | Obese Class II           | height = 1.62, weight = 95.0        | BMI = 36.19      | 36.19         | OK       |
 | 11      | Obese Class III        | height = 1.54, weight = 97.0        | BMI = 40.90      | 40.90         | OK       |
-| 12      | Obese Class III                 | height = 1.80, weight = 97.0        | BMI = 29.93      | 29.93         | OK       |
+| 12      | Obese Class III                 | height = 1.60, weight = 110.0        | BMI = 42.96      | 42.96         | OK       |
 | 13      | Underweight min      | stones = 7, pounds = 10, feet = 5, inches = 8 | BMI = 16.42  | 16.42         | OK       |
 | 14      | Underweight max      | stones = 8, pounds = 0, feet = 6, inches = 0 | BMI = 15.19  | 15.19         | OK       |
 | 15      | Normal weight        | stones = 10, pounds = 5, feet = 5, inches = 10 | BMI = 20.80 | 20.80         | OK       |
