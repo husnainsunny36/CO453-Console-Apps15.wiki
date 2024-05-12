@@ -76,14 +76,14 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 02      | Underweight max      | height = 1.625, weight = 47.1       | BMI = 17.84      | 17.84         | OK       |
 | 03      | Normal weight        | height = 1.75, weight = 60.0        | BMI = 19.59      | 19.59         | OK       |
 | 04      | Normal Weight           | height = 1.80, weight = 70.0        | BMI = 21.60      | 21.60         | OK       |
-| 05      | Normal weight        | height = 1.65, weight = 55.0        | BMI = 20.20      | 20.20         | OK       |
+| 05      | Over weight        | height = 1.65, weight = 68.0        | BMI = 24.97      | 24.97         | OK       |
 | 06      | Overweight                | height = 1.70, weight = 80.0        | BMI = 27.68      | 27.68         | OK       |
-| 07      | Underweight          | height = 1.57, weight = 45.5        | BMI = 18.45      | 18.45         | OK       |
-| 08      | Overweight           | height = 1.90, weight = 90.0        | BMI = 24.93      | 24.93         | OK       |
-| 09      | Overweight           | height = 1.60, weight = 65.0        | BMI = 25.39      | 25.39         | OK       |
-| 10      | Overweight           | height = 1.85, weight = 86.0        | BMI = 25.12      | 25.12         | OK       |
-| 11      | Normal weight        | height = 1.68, weight = 58.0        | BMI = 20.54      | 20.54         | OK       |
-| 12      | Obese                 | height = 1.80, weight = 97.0        | BMI = 29.93      | 29.93         | OK       |
+| 07      | Obese Class I          | height = 1.57, weight = 45.5        | BMI = 18.45      | 18.45         | OK       |
+| 08      | Obese Class I           | height = 1.90, weight = 90.0        | BMI = 24.93      | 24.93         | OK       |
+| 09      | Obese Class II           | height = 1.60, weight = 65.0        | BMI = 25.39      | 25.39         | OK       |
+| 10      | Obese Class II           | height = 1.85, weight = 86.0        | BMI = 25.12      | 25.12         | OK       |
+| 11      | Obese Class III        | height = 1.68, weight = 58.0        | BMI = 20.54      | 20.54         | OK       |
+| 12      | Obese Class III                 | height = 1.80, weight = 97.0        | BMI = 29.93      | 29.93         | OK       |
 | 13      | Underweight min      | stones = 7, pounds = 10, feet = 5, inches = 8 | BMI = 16.42  | 16.42         | OK       |
 | 14      | Underweight max      | stones = 8, pounds = 0, feet = 6, inches = 0 | BMI = 15.19  | 15.19         | OK       |
 | 15      | Normal weight        | stones = 10, pounds = 5, feet = 5, inches = 10 | BMI = 20.80 | 20.80         | OK       |
