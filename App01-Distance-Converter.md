@@ -42,33 +42,7 @@ Only one of the the following features is required to achieve an outstanding app
 ### Class Diagram
 ![Activity Diagram](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/ConsoleAppProject/App01/UML_Class%20Diagram%20(1).png)
 
-## Required Screen Shots
-### Screen Shot 1 
 
-Miles To Feet
-
-
-![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Miles%20to%20feet.png)
-
-Feet To Miles
-
-![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Feet%20to%20miles.png)
-
-Metres To Feet
-
-![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Metres%20to%20feet.png)
-
-Feet To Metres
-
-![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Feet%20to%20Metres.png)
-
-Metres To Miles
-
-![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Metres%20to%20Miles.png)
-
-Miles To Metres
-
-![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Miles%20to%20Metres.png)
 
 ### Screen Shot 2 
 Invalid Distance
@@ -111,6 +85,33 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 01 | Invalid distance | miles = 1.0m | Error Message & repeat |error: please enter valid number  |OK|
 | 02 | Invalid distance | miles = -50 | Error Message & repeat |error: please enter valid number  |Ok |
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | error, Invalid Input |Ok |
+
+
+Miles To Feet
+
+
+![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Miles%20to%20feet.png)
+
+Feet To Miles
+
+![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Feet%20to%20miles.png)
+
+Metres To Feet
+
+![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Metres%20to%20feet.png)
+
+Feet To Metres
+
+![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Feet%20to%20Metres.png)
+
+Metres To Miles
+
+![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Metres%20to%20Miles.png)
+
+Miles To Metres
+
+![Screen Shot](https://github.com/husnainsunny36/CO453-Console-Apps15/blob/master/Images/Miles%20to%20Metres.png)
+
 
 ## Evaluation
 1. No option to go back and changer the input once is entered.
