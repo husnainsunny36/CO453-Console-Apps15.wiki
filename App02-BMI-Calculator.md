@@ -88,7 +88,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 14      | Underweight max      | stones = 8, pounds = 0, feet = 6, inches = 0 | BMI = 15.19  | 15.19         | OK       |
 | 15      | Normal weight        | stones = 10, pounds = 5, feet = 5, inches = 10 | BMI = 20.80 | 20.80         | OK       |
 | 16      | Normal Weight           | stones = 11, pounds = 1, feet = 5, inches = 8 | BMI = 23.56 | 23.56         | OK       |
-| 17      | Obese                 | stones = 14, pounds = 0, feet = 5, inches = 5 | BMI = 32.61 | 32.61         | OK       |
+| 17      | Overweight                 | stones = 15, pounds = 0, feet = 6, inches = 4 | BMI = 25.55 | 25.55         | OK       |
 | 18      | Underweight          | stones = 8, pounds = 12, feet = 6, inches = 0 | BMI = 16.81 | 16.81         | OK       |
 | 19      | Overweight           | stones = 11, pounds = 5, feet = 6, inches = 3 | BMI = 19.87 | 19.87         | OK       |
 | 20      | Obese                 | stones = 13, pounds = 9, feet = 5, inches = 9 | BMI = 28.20 | 28.20         | OK       |
