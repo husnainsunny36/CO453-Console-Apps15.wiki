@@ -94,7 +94,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 20      | Obese Class I                 | stones = 14, pounds = 2, feet = 5, inches = 6 | BMI = 31.95 | 31.95         | OK       |
 | 21      | Obese Class II          | stones = 15, pounds = 1, feet = 5, inches = 3 | BMI = 37.37 | 37.37         | OK       |
 | 22      | Obese Class II                 | stones = 14, pounds = 1, feet = 5, inches = 2 | BMI = 36.02.88 | 36.02         | OK       |
-| 23      | Obese Class III        | stones = 10, pounds = 0, feet = 5, inches = 3 | BMI = 24.80 | 24.80         | OK       |
+| 23      | Obese Class III        | stones = 16, pounds = 2, feet = 5, inches = 1 | BMI = 42.69 | 42.69         | OK       |
 | 24      | Obese Class III                 | stones = 16, pounds = 6, feet = 6, inches = 6 | BMI = 26.58 | 26.58         | OK       |
 
 
