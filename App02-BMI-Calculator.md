@@ -89,13 +89,13 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 15      | Normal weight        | stones = 10, pounds = 5, feet = 5, inches = 10 | BMI = 20.80 | 20.80         | OK       |
 | 16      | Normal Weight           | stones = 11, pounds = 1, feet = 5, inches = 8 | BMI = 23.56 | 23.56         | OK       |
 | 17      | Overweight                 | stones = 15, pounds = 0, feet = 6, inches = 4 | BMI = 25.55 | 25.55         | OK       |
-| 18      | Underweight          | stones = 8, pounds = 12, feet = 6, inches = 0 | BMI = 16.81 | 16.81         | OK       |
-| 19      | Overweight           | stones = 11, pounds = 5, feet = 6, inches = 3 | BMI = 19.87 | 19.87         | OK       |
-| 20      | Obese                 | stones = 13, pounds = 9, feet = 5, inches = 9 | BMI = 28.20 | 28.20         | OK       |
-| 21      | Underweight          | stones = 8, pounds = 14, feet = 5, inches = 6 | BMI = 20.33 | 20.33         | OK       |
-| 22      | Obese                 | stones = 15, pounds = 3, feet = 6, inches = 0 | BMI = 28.88 | 28.88         | OK       |
-| 23      | Normal weight        | stones = 10, pounds = 0, feet = 5, inches = 3 | BMI = 24.80 | 24.80         | OK       |
-| 24      | Obese                 | stones = 16, pounds = 6, feet = 6, inches = 6 | BMI = 26.58 | 26.58         | OK       |
+| 18      | Overweight          | stones = 13, pounds = 1, feet = 5, inches = 8 | BMI = 27.82 | 27.82         | OK       |
+| 19      | Obese Class I           | stones = 11, pounds = 5, feet = 6, inches = 3 | BMI = 19.87 | 19.87         | OK       |
+| 20      | Obese Class I                 | stones = 13, pounds = 9, feet = 5, inches = 9 | BMI = 28.20 | 28.20         | OK       |
+| 21      | Obese Class II          | stones = 8, pounds = 14, feet = 5, inches = 6 | BMI = 20.33 | 20.33         | OK       |
+| 22      | Obese Class II                 | stones = 15, pounds = 3, feet = 6, inches = 0 | BMI = 28.88 | 28.88         | OK       |
+| 23      | Obese Class III        | stones = 10, pounds = 0, feet = 5, inches = 3 | BMI = 24.80 | 24.80         | OK       |
+| 24      | Obese Class III                 | stones = 16, pounds = 6, feet = 6, inches = 6 | BMI = 26.58 | 26.58         | OK       |
 
 
 
